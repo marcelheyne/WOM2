@@ -1,14 +1,14 @@
 {
   "type": "playlist",
-  "title": "Ich verstehe beim Arzt nicht alles. Was kann ich tun?",
+  "title": "Beim Arzt nicht alles verstanden?",
   "analytics": { "siteId": 1 },
   "branding": {
     "logo": "images/audioclue.png",
-    "primary": "#D6EC83",
+    "primary": "#123D40",
     "accent": "#123D40",
     "logoHeight": 30
   },
   "tracks": [
-    { "title": "Ich verstehe beim Arzt nicht alles. Was kann ich tun?", "src": "audio/audio.mp3" }
+    { "title": "Beim Arzt nicht alles verstanden?", "src": "audio/audio.mp3" }
   ]
 }
