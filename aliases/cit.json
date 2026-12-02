@@ -1,3 +1,4 @@
 {
-  "demo": { "id": "100", "canonical": true }
+  "demo": { "id": "100", "canonical": true },
+  "arztgespraech": { "id": "102", "canonical": true },
 }
