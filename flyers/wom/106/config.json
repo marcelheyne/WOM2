@@ -9,7 +9,7 @@
     "logoHeight": 100
   },
   "tracks": [
-    { "title": "SND30 : Où en est le Cameroun ?", "src": "audio/audio.mp3" }
+    { "title": "*** DEMO *** SND30 : Où en est le Cameroun ?", "src": "audio/audio.mp3" }
   ],
   "interaction": { "preset": "cta" },
 "cta": {
