@@ -9,5 +9,6 @@
   "demo": { "id": "800", "canonical": true },
   "breath": { "id": "801", "canonical": true },
   "lgkp": { "id": "1002", "canonical": true },
+  "snd30": { "id": "106", "canonical": true },
   "dfl": { "id": "200", "canonical": true }  
 }
