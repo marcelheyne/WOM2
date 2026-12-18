@@ -6,7 +6,7 @@
     "logo": "images/cafi_logo.png",
     "primary": "#2586a2",
     "accent": "#40bbb6",
-    "logoHeight": 80
+    "logoHeight": 100
   },
   "tracks": [
     { "title": "SND30 : Où en est le Cameroun ?", "src": "audio/audio.mp3" }
@@ -16,6 +16,6 @@
     "mode": "cta",
     "type": "url",
     "url": "https://cafi-cameroon.cm/revues-sectorielles-snd30-vue-ensemble-economie-gouvernance/",
-    "color": "#FF8000"
+    "color": "#E87924"
   }
 }
